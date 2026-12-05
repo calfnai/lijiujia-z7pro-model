@@ -71,3 +71,43 @@
     #accessory-expansion-modules-20261123 .mount-copy p, .lock-previews .zoom {font-size: 13px}
     .mount-lower .lock-previews {width: min(280px, 100%)}
 }
+
+.aeris-scene {
+    padding: 0;
+    background: #eeece7;
+    color: #202724;
+}
+.aeris-scene figure, .aeris-scene figure .zoom {width: 100%; height: 100%}
+.aeris-scene figure img {object-fit: contain}
+.aeris-scene-overlay .aeris-scene-heading {
+    position: absolute;
+    top: 14%;
+    left: 5.5%;
+    z-index: 1;
+    width: 36%;
+    pointer-events: none;
+}
+.aeris-scene-heading p {font-size: 22px; font-weight: 500; color: #343d38; margin-bottom: 8px}
+.aeris-scene-heading h1 {font-size: 60px; font-weight: 600; margin: 0; letter-spacing: -0.035em}
+.aeris-scene-heading h1 span {font-size: 0.73em; font-weight: 500; letter-spacing: 0.02em}
+.aeris-scene-captioned {padding: 25px 52px 35px}
+.aeris-scene-captioned .aeris-scene-heading {display: flex; flex: none; gap: 24px; align-items: baseline; margin-bottom: 14px}
+.aeris-scene-captioned .aeris-scene-heading p {margin: 0}
+.aeris-scene-captioned h1 {font-size: 39px}
+.aeris-scene-captioned figure {height: auto; flex: 1}
+@media screen and (max-width: 640px) {
+    .slide.aeris-scene {min-height: 0; padding: 0 0 26px}
+    .slide.aeris-scene .aeris-scene-heading {
+        display: block;
+        position: relative;
+        top: auto;
+        left: auto;
+        width: 100%;
+        margin: 0;
+        padding: 13px 16px 10px;
+    }
+    .slide.aeris-scene .aeris-scene-heading p {font-size: 12px; margin-bottom: 4px}
+    .slide.aeris-scene .aeris-scene-heading h1 {font-size: 26px}
+    .slide.aeris-scene figure {height: auto; aspect-ratio: 16 / 9}
+    .slide.aeris-scene figure .zoom {display: block}
+}
