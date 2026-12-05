@@ -72,3 +72,30 @@
     .panel-mount figure .source-photo {height: auto; aspect-ratio: 2 / 1}
     .panel-mount p, .panel-mount strong {font-size: 11px}
 }
+
+.rail-board {grid-template-columns: minmax(0, 1fr); gap: 9px; align-content: space-between}
+.rail-option {
+    display: grid;
+    grid-template-columns: 160px 306px minmax(0,1fr);
+    grid-template-rows: 1fr auto;
+    column-gap: 21px;
+    align-items: center;
+}
+.rail-option h2 {grid-column: 1; grid-row: 1 / span 2; margin: 0; font-size: 25px}
+.rail-option h2 span {display: block; margin-bottom: 3px}
+.rail-option .rail-full {grid-column: 2; grid-row: 1 / span 2}
+.rail-option .rail-close {grid-column: 3; grid-row: 1; height: 148px; margin: 0; align-self: end}
+.rail-option .rail-close .rail-device {bottom: -56px}
+.rail-option .rail-caption {grid-column: 3; grid-row: 2; margin: 5px 0 6px; font-size: 17px}
+.rail-texture-page figure {height: auto; flex: 1; min-height: 0}
+.rail-texture-page .source-photo {background: #f3f2ee}
+@media screen and (max-width: 640px) {
+    .rail-board {gap: 20px}
+    .rail-option {display: block}
+    .rail-option h2 {font-size: 17px; margin: 6px 0 10px}
+    .rail-option h2 span {display: inline; margin: 0}
+    .rail-option .rail-close {height: 79px; margin-top: 8px}
+    .rail-option .rail-close .rail-device {bottom: -20px}
+    .rail-option .rail-caption {font-size: 12px}
+    .rail-texture-page .source-photo {aspect-ratio: 2 / 1}
+}
