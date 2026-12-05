@@ -52,3 +52,20 @@
     .cushion-refs {grid-template-columns:repeat(2,minmax(0,1fr)); grid-template-rows:auto; gap:8px}
     .mobility-layout > div .source-photo {flex:none}
 }
+
+.mount-lower .lock-previews {width: min(280px, 25%); flex: none}
+.lock-previews > a {display: inline-block; margin-bottom: 9px; color: #29382f; font-size: 17px; text-decoration: underline; text-underline-offset: 4px}
+.lock-previews > div {display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px}
+.lock-previews .zoom {display: grid; gap: 4px; width: 100%; padding: 0; border: 0; background: none; color: #46534a; text-align: left; font-size: 15px}
+.lock-previews .zoom img {width: 100%; aspect-ratio: 4 / 3; object-fit: contain; background: #fff; display: block}
+.review-plugin .plugin-locks figcaption strong {display: block; margin-bottom: 4px; color: #29382f}
+@media screen and (max-width: 640px) {
+    #accessory-expansion-modules-20261123 .four-grid {gap: 8px}
+    #accessory-expansion-modules-20261123 .four-grid .four-image {height: auto; aspect-ratio: 1}
+    #accessory-expansion-modules-20261123 .four-grid figcaption {font-size: 12px}
+    #accessory-expansion-modules-20261123 .mount-lower {display: grid; height: auto; grid-template-columns: minmax(0, 1fr); gap: 12px}
+    #accessory-expansion-modules-20261123 .mount-lower .accessory-region {width: min(100%, 370px)}
+    #accessory-expansion-modules-20261123 .mount-copy h2 {font-size: 17px; margin-bottom: 4px}
+    #accessory-expansion-modules-20261123 .mount-copy p, .lock-previews .zoom {font-size: 13px}
+    .mount-lower .lock-previews {width: min(240px, 100%)}
+}
