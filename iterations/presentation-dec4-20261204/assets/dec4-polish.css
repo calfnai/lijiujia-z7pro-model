@@ -1,0 +1,54 @@
+#s1 .dec4-intro img,
+#four-lifestyle-scenes .dec4-intro img {
+    object-position: center;
+}
+.review-home-opener {grid-template-columns: 330px minmax(0, 1fr)}
+.aeris-views-large .source-photo img {transform: scale(1.16)}
+.aeris-single-profile figure {height: auto; flex: 1}
+.aeris-single-profile .aeris-side-full img {transform: scale(1.02)}
+.aeris-single-profile .aeris-standing-photo .source-photo {background: #eeeee9}
+.side-proposals {display: grid; flex: 1; min-height: 0; grid-template-rows: repeat(3,minmax(0,1fr)); gap: 18px}
+.side-proposals .side-proposal {display:grid; grid-template-columns: 180px minmax(0,1fr); align-items:center; gap:24px}
+.side-proposal figcaption {padding: 0; margin: 0; font-size: 27px; font-weight: 600}
+.side-proposal-detail {
+    position: relative;
+    height: 100%;
+    min-height: 0;
+    width: 100%;
+    overflow: hidden;
+    background: #efefea;
+}
+.side-proposal-view {
+    position: absolute; width: 135%; left: -18.5%; bottom: -43px;
+    aspect-ratio: 3840 / 2399;
+}
+.side-proposal-base {width: 100%; height: 100%; object-fit: contain;}
+.side-proposal-art {position:absolute; left: 24.16%; top: 85.35%; width: 58.43%; height: 2.58%; object-fit: contain}
+.compare-frames {gap: 24px}
+.compare-frames figcaption strong {display: block; font-size: 29px; margin-bottom: 5px; color: #283d31}
+.compare-frames figcaption {min-height: 95px}
+.compare-frames figcaption span {font-size: 22px; line-height: 1.45}
+.mobility-layout {display:grid; grid-template-columns: minmax(0, 2.7fr) minmax(0, 1fr); gap: 24px; flex:1; min-height:0}
+.mobility-layout > div {min-height: 0}
+.mobility-layout > div figure {height: 100%; justify-content: center}
+.mobility-layout > div .source-photo {flex: 0 0 62%; max-height: 435px}
+.mobility-layout > figure .source-photo {background:#f3f2ed}
+.cushion-layout {display:grid; grid-template-columns: minmax(0, 3fr) minmax(0,1fr); gap: 24px; flex: 1; min-height: 0}
+.cushion-refs {display: grid; grid-template-rows: 1.1fr .9fr; gap:15px; min-height:0}
+.cushion-refs figcaption {font-size: 17px; padding-top: 6px}
+.rail-option .rail-full.zoom {height:auto; border:0; display:block; grid-column:2; grid-row:1 / span 2; background:#f0efeb}
+.rail-option .rail-full.zoom:focus-visible {outline: 3px solid #62776c; outline-offset: 3px}
+@media screen and (max-width:640px) {
+    .review-home-opener {grid-template-columns: minmax(0,1fr)}
+    .side-proposals {grid-template-rows: auto; flex:none}
+    .side-proposals .side-proposal {display:flex; align-items:stretch; gap:6px}
+    .side-proposal figcaption {font-size:14px}
+    .side-proposal-detail {height:86px}
+    .side-proposal-view {bottom:-11px}
+    .compare-frames figcaption {min-height:0}
+    .compare-frames figcaption strong {font-size:18px}
+    .compare-frames figcaption span {font-size:13px}
+    .mobility-layout, .cushion-layout {grid-template-columns:minmax(0,1fr); flex:none; gap:12px}
+    .cushion-refs {grid-template-columns:repeat(2,minmax(0,1fr)); grid-template-rows:auto; gap:8px}
+    .mobility-layout > div .source-photo {flex:none}
+}
