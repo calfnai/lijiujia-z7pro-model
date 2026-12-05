@@ -60,6 +60,8 @@
 .lock-previews .zoom img {width: 100%; aspect-ratio: 4 / 3; object-fit: contain; background: #fff; display: block}
 .review-plugin .plugin-locks figcaption strong {display: block; margin-bottom: 4px; color: #29382f}
 @media screen and (max-width: 640px) {
+    #accessory-expansion-modules-20261123.slide h1 {font-size: 24px; margin: 0 0 14px}
+    #accessory-expansion-modules-20261123 footer {position: static; margin-top: 12px; font-size: 11px; letter-spacing: 0}
     #accessory-expansion-modules-20261123 .four-grid {gap: 8px}
     #accessory-expansion-modules-20261123 .four-grid .four-image {height: auto; aspect-ratio: 1}
     #accessory-expansion-modules-20261123 .four-grid figcaption {font-size: 12px}
@@ -67,5 +69,5 @@
     #accessory-expansion-modules-20261123 .mount-lower .accessory-region {width: min(100%, 370px)}
     #accessory-expansion-modules-20261123 .mount-copy h2 {font-size: 17px; margin-bottom: 4px}
     #accessory-expansion-modules-20261123 .mount-copy p, .lock-previews .zoom {font-size: 13px}
-    .mount-lower .lock-previews {width: min(240px, 100%)}
+    .mount-lower .lock-previews {width: min(280px, 100%)}
 }
