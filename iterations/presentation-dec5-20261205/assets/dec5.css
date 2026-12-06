@@ -355,3 +355,36 @@
     .aeris-lock-copy .aeris-lock-reference { display: none; }
     .aeris-lock-rows article > figure .dec5-image { min-height: 72px; }
 }
+
+.aeris-storage-grid, .aeris-source-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0,1fr));
+    gap: 12px 22px;
+    flex: 1;
+    min-height: 0;
+}
+.aeris-storage-grid { grid-template-rows: minmax(0,1fr) auto; }
+.aeris-source-grid { grid-template-rows: repeat(2,minmax(0,1fr)); }
+.aeris-storage-grid > figure, .aeris-source-grid > figure {
+    display: grid;
+    grid-template-rows: minmax(0,1fr) auto;
+}
+.aeris-storage-grid .dec5-image, .aeris-source-grid .dec5-image, .aeris-home-user .dec5-image { background: transparent; }
+.aeris-storage-grid figcaption, .aeris-source-grid figcaption { font-size: 19px; margin-top: 5px; }
+.aeris-material-options {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: repeat(3,minmax(0,1fr));
+    gap: 12px;
+}
+.aeris-material-options figure { display: grid; align-items: center; grid-template-columns: 106px 1fr; gap: 10px; }
+.aeris-material-options .dec5-image { height: 55px; border-radius: 4px; }
+.aeris-material-options .dec5-image img { object-fit: cover; }
+.aeris-material-options figcaption { margin: 0; }
+@media screen and (max-width:640px) {
+    .aeris-storage-grid, .aeris-source-grid { gap: 7px; }
+    .aeris-storage-grid figcaption, .aeris-source-grid figcaption { font-size: 12px; }
+    .aeris-material-options { gap: 5px; }
+    .aeris-material-options figure { grid-template-columns: 1fr; gap: 3px; }
+    .aeris-material-options .dec5-image { height: 64px; }
+}
