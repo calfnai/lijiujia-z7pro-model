@@ -1,0 +1,101 @@
+#s1 .dec4-intro figure,
+#four-lifestyle-scenes .dec4-intro figure {background: #ece4da}
+#s1 .dec4-intro img,
+#four-lifestyle-scenes .dec4-intro img {object-position: 53% 50%}
+.review-home-opener {grid-template-columns: 368px minmax(0,1fr); gap: 23px; background: #f1ede6}
+.review-home-opener figure img {object-fit: cover}
+.review-scene .review-scene-photo {height: auto; flex: 1}
+.review-scene .review-scene-photo .source-photo {background: #ebe4db}
+.review-scene .review-scene-photo img {object-fit: contain}
+.rail-board {display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 21px; align-items: center; flex: 1}
+.rail-option {align-self: start; min-width: 0}
+.rail-option h2 {font-size: 27px; margin: 12px 0 14px; color: #31443a}
+.rail-option h2 span {font-size: 18px; color: #745740; padding-right: 5px}
+.rail-full, .rail-close {position: relative; overflow: hidden; background: #f0efeb}
+.rail-close {height: 133px; margin-top: 12px; background: #f3f2ef}
+.rail-device {position: relative; width: 100%; aspect-ratio: 3840 / 2399}
+.rail-device img {width: 100%; height: 100%; object-fit: contain}
+.rail-piece {
+    position: absolute; top: 84.45%; width: 25.2%; height: 1.85%;
+    border-radius: 100px; background: #ed791e url('source/dec4-23.webp') 85% var(--texture-y) / 122% 1000% no-repeat;
+    box-shadow: 0 0.7px 0.8px #71340b70;
+}
+.rail-piece.forward {left: 24.5%}
+.rail-piece.rearward {left: 53.8%}
+.rail-close .rail-device {position: absolute; width: 165%; left: -36.6%; bottom: -26px}
+.rail-caption {display: grid; grid-template-columns: 1fr 1fr; text-align: center; margin-top: 10px; font-size: 18px; color: #49584c}
+.plugin-merge {display: grid; grid-template-columns: 1.35fr 1fr; gap: 25px; flex: 1; min-height: 0}
+.plugin-locks {display: grid; grid-template-columns: 1fr 1fr; gap: 18px; align-items: stretch; min-width: 0; min-height: 0}
+.plugin-locks figure .source-photo {background: #f5f3ed}
+.review-plugin .source-note {margin-bottom: 4px}
+.panel-review {display: grid; grid-template-columns: 345px 1fr; min-height: 0; gap: 35px; flex: 1}
+.panel-machine img {object-fit: contain}
+.panel-swatches {align-self: center; display: grid; width: 100%; grid-template-columns: repeat(6,minmax(0,1fr)); gap: 12px}
+.panel-swatches figure {min-width: 0}
+.panel-swatch {
+    aspect-ratio: 176 / 315; width: 100%; border-radius: 10px;
+    background: #dad3c7 url('review/historical-swatches.jpg') var(--swatch-x) 42.86% / 981.82% 288.89% no-repeat;
+}
+.panel-swatches figcaption {padding-top: 12px; font-size: 20px}
+.panel-swatches small {display: block; margin-top: 5px; font-size: 14px; color: #5c655a}
+@media screen and (max-width:640px) {
+    .review-home-opener {grid-template-columns: 1fr}
+    .review-home-opener figure img {object-fit: contain}
+    .rail-board, .plugin-merge, .panel-review {grid-template-columns: 1fr; flex: none; gap: 14px}
+    .rail-option h2 {font-size: 17px; margin: 6px 0 10px}
+    .rail-option h2 span, .rail-caption {font-size: 12px}
+    .rail-close {height: 79px; margin-top: 8px}
+    .rail-close .rail-device {bottom: -20px}
+    .plugin-locks {align-items: start}
+    .plugin-locks figure figcaption {font-size: 12px}
+    .panel-machine .source-photo {aspect-ratio: 4 / 5; max-height: 370px}
+    .panel-swatches {grid-template-columns: repeat(3,minmax(0,1fr)); gap: 12px}
+    .panel-swatches figcaption {font-size: 13px}
+    .panel-swatches small {font-size: 11px}
+}
+.panel-mount {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: 198px minmax(0,1fr);
+    align-items: center;
+    gap: 18px;
+    border-top: 1px solid #d7d8ce;
+    margin-top: 9px;
+    padding-top: 12px;
+    min-height: 0;
+}
+.panel-mount figure .source-photo {height: 103px; background: #f5eee7}
+.panel-mount p {margin: 0; color: #435447; font-size: 19px; line-height: 1.5}
+.panel-mount strong {font-size: 21px; color: #263a31}
+@media screen and (max-width:640px) {
+    .panel-mount {grid-template-columns: 115px minmax(0,1fr); gap: 8px; margin-top: 2px}
+    .panel-mount figure .source-photo {height: auto; aspect-ratio: 2 / 1}
+    .panel-mount p, .panel-mount strong {font-size: 11px}
+}
+
+.rail-board {grid-template-columns: minmax(0, 1fr); gap: 9px; align-content: space-between}
+.rail-option {
+    display: grid;
+    grid-template-columns: 160px 306px minmax(0,1fr);
+    grid-template-rows: 1fr auto;
+    column-gap: 21px;
+    align-items: center;
+}
+.rail-option h2 {grid-column: 1; grid-row: 1 / span 2; margin: 0; font-size: 25px}
+.rail-option h2 span {display: block; margin-bottom: 3px}
+.rail-option .rail-full {grid-column: 2; grid-row: 1 / span 2}
+.rail-option .rail-close {grid-column: 3; grid-row: 1; height: 148px; margin: 0; align-self: end}
+.rail-option .rail-close .rail-device {bottom: -56px}
+.rail-option .rail-caption {grid-column: 3; grid-row: 2; margin: 5px 0 6px; font-size: 17px}
+.rail-texture-page figure {height: auto; flex: 1; min-height: 0}
+.rail-texture-page .source-photo {background: #f3f2ee}
+@media screen and (max-width: 640px) {
+    .rail-board {gap: 20px}
+    .rail-option {display: block}
+    .rail-option h2 {font-size: 17px; margin: 6px 0 10px}
+    .rail-option h2 span {display: inline; margin: 0}
+    .rail-option .rail-close {height: 79px; margin-top: 8px}
+    .rail-option .rail-close .rail-device {bottom: -20px}
+    .rail-option .rail-caption {font-size: 12px}
+    .rail-texture-page .source-photo {aspect-ratio: 2 / 1}
+}

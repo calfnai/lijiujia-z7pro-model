@@ -1,0 +1,113 @@
+#s1 .dec4-intro img,
+#four-lifestyle-scenes .dec4-intro img {
+    object-position: center;
+}
+.review-home-opener {grid-template-columns: 330px minmax(0, 1fr)}
+.aeris-views-large .source-photo img {transform: scale(1.16)}
+.aeris-single-profile figure {height: auto; flex: 1}
+.aeris-single-profile .aeris-side-full img {transform: scale(1.02)}
+.aeris-single-profile .aeris-standing-photo .source-photo {background: #eeeee9}
+.side-proposals {display: grid; flex: 1; min-height: 0; grid-template-rows: repeat(3,minmax(0,1fr)); gap: 18px}
+.side-proposals .side-proposal {display:grid; grid-template-columns: 180px minmax(0,1fr); align-items:center; gap:24px}
+.side-proposal figcaption {padding: 0; margin: 0; font-size: 27px; font-weight: 600}
+.side-proposal-detail {
+    position: relative;
+    height: 100%;
+    min-height: 0;
+    width: 100%;
+    overflow: hidden;
+    background: #efefea;
+}
+.side-proposal-view {
+    position: absolute; width: 135%; left: -18.5%; bottom: -43px;
+    aspect-ratio: 3840 / 2399;
+}
+.side-proposal-base {width: 100%; height: 100%; object-fit: contain;}
+.side-proposal-art {position:absolute; left: 24.16%; top: 85.35%; width: 58.43%; height: 2.58%; object-fit: contain}
+.compare-frames {gap: 24px}
+.compare-frames figcaption strong {display: block; font-size: 29px; margin-bottom: 5px; color: #283d31}
+.compare-frames figcaption {min-height: 95px}
+.compare-frames figcaption span {font-size: 22px; line-height: 1.45}
+.mobility-layout {display:grid; grid-template-columns: minmax(0, 2.7fr) minmax(0, 1fr); gap: 24px; flex:1; min-height:0}
+.mobility-layout > div {min-height: 0}
+.mobility-layout > div figure {height: 100%; justify-content: center}
+.mobility-layout > div .source-photo {flex: 0 0 62%; max-height: 435px}
+.mobility-layout > figure .source-photo {background:#f3f2ed}
+.cushion-layout {display:grid; grid-template-columns: minmax(0, 3fr) minmax(0,1fr); gap: 24px; flex: 1; min-height: 0}
+.cushion-refs {display: grid; grid-template-rows: 1.1fr .9fr; gap:15px; min-height:0}
+.cushion-refs figcaption {font-size: 17px; padding-top: 6px}
+.rail-option .rail-full.zoom {height:auto; border:0; display:block; grid-column:2; grid-row:1 / span 2; background:#f0efeb}
+.rail-option .rail-full.zoom:focus-visible {outline: 3px solid #62776c; outline-offset: 3px}
+@media screen and (max-width:640px) {
+    .review-home-opener {grid-template-columns: minmax(0,1fr)}
+    .side-proposals {grid-template-rows: auto; flex:none}
+    .side-proposals .side-proposal {display:flex; align-items:stretch; gap:6px}
+    .side-proposal figcaption {font-size:14px}
+    .side-proposal-detail {height:86px}
+    .side-proposal-view {bottom:-11px}
+    .compare-frames figcaption {min-height:0}
+    .compare-frames figcaption strong {font-size:18px}
+    .compare-frames figcaption span {font-size:13px}
+    .mobility-layout, .cushion-layout {grid-template-columns:minmax(0,1fr); flex:none; gap:12px}
+    .cushion-refs {grid-template-columns:repeat(2,minmax(0,1fr)); grid-template-rows:auto; gap:8px}
+    .mobility-layout > div .source-photo {flex:none}
+}
+
+.mount-lower .lock-previews {width: min(280px, 25%); flex: none}
+.lock-previews > a {display: inline-block; margin-bottom: 9px; color: #29382f; font-size: 17px; text-decoration: underline; text-underline-offset: 4px}
+.lock-previews > div {display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px}
+.lock-previews .zoom {display: grid; gap: 4px; width: 100%; padding: 0; border: 0; background: none; color: #46534a; text-align: left; font-size: 15px}
+.lock-previews .zoom img {width: 100%; aspect-ratio: 4 / 3; object-fit: contain; background: #fff; display: block}
+.review-plugin .plugin-locks figcaption strong {display: block; margin-bottom: 4px; color: #29382f}
+@media screen and (max-width: 640px) {
+    #accessory-expansion-modules-20261123.slide h1 {font-size: 24px; margin: 0 0 14px}
+    #accessory-expansion-modules-20261123 footer {position: static; margin-top: 12px; font-size: 11px; letter-spacing: 0}
+    #accessory-expansion-modules-20261123 .four-grid {gap: 8px}
+    #accessory-expansion-modules-20261123 .four-grid .four-image {height: auto; aspect-ratio: 1}
+    #accessory-expansion-modules-20261123 .four-grid figcaption {font-size: 12px}
+    #accessory-expansion-modules-20261123 .mount-lower {display: grid; height: auto; grid-template-columns: minmax(0, 1fr); gap: 12px}
+    #accessory-expansion-modules-20261123 .mount-lower .accessory-region {width: min(100%, 370px)}
+    #accessory-expansion-modules-20261123 .mount-copy h2 {font-size: 17px; margin-bottom: 4px}
+    #accessory-expansion-modules-20261123 .mount-copy p, .lock-previews .zoom {font-size: 13px}
+    .mount-lower .lock-previews {width: min(280px, 100%)}
+}
+
+.aeris-scene {
+    padding: 0;
+    background: #eeece7;
+    color: #202724;
+}
+.aeris-scene figure, .aeris-scene figure .zoom {width: 100%; height: 100%}
+.aeris-scene figure img {object-fit: contain}
+.aeris-scene-overlay .aeris-scene-heading {
+    position: absolute;
+    top: 14%;
+    left: 5.5%;
+    z-index: 1;
+    width: 36%;
+    pointer-events: none;
+}
+.aeris-scene-heading p {font-size: 22px; font-weight: 500; color: #343d38; margin-bottom: 8px}
+.aeris-scene-heading h1 {font-size: 60px; font-weight: 600; margin: 0; letter-spacing: -0.035em}
+.aeris-scene-heading h1 span {font-size: 0.73em; font-weight: 500; letter-spacing: 0.02em}
+.aeris-scene-captioned {padding: 25px 52px 35px}
+.aeris-scene-captioned .aeris-scene-heading {display: flex; flex: none; gap: 24px; align-items: baseline; margin-bottom: 14px}
+.aeris-scene-captioned .aeris-scene-heading p {margin: 0}
+.aeris-scene-captioned h1 {font-size: 39px}
+.aeris-scene-captioned figure {height: auto; flex: 1}
+@media screen and (max-width: 640px) {
+    .slide.aeris-scene {min-height: 0; padding: 0 0 26px}
+    .slide.aeris-scene .aeris-scene-heading {
+        display: block;
+        position: relative;
+        top: auto;
+        left: auto;
+        width: 100%;
+        margin: 0;
+        padding: 13px 16px 10px;
+    }
+    .slide.aeris-scene .aeris-scene-heading p {font-size: 12px; margin-bottom: 4px}
+    .slide.aeris-scene .aeris-scene-heading h1 {font-size: 26px}
+    .slide.aeris-scene figure {height: auto; aspect-ratio: 16 / 9}
+    .slide.aeris-scene figure .zoom {display: block}
+}
