@@ -22,4 +22,44 @@ function toggleMenu(show){menu.hidden=!show;if(show){lastFocus=document.activeEl
 document.querySelector('[data-prev]').onclick=()=>go(current-1);document.querySelector('[data-next]').onclick=()=>go(current+1);document.querySelector('[data-menu]').onclick=()=>toggleMenu(true);menu.querySelector('button').onclick=()=>toggleMenu(false);menu.querySelectorAll('a').forEach(a=>a.onclick=e=>{e.preventDefault();toggleMenu(false);go(pageIndex(a.hash))});
 document.querySelector('[data-full]').onclick=async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else await document.documentElement.requestFullscreen()}catch{}};document.querySelector('[data-print]').onclick=()=>window.print();
 document.addEventListener('keydown',e=>{if(e.key==='Escape'){toggleMenu(false);if(modal.open)modal.close();return}if(modal.open)return;if(!menu.hidden){if(e.key==='Tab'){const focus=[...menu.querySelectorAll('button,a')],first=focus[0],last=focus.at(-1);if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus()}else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus()}}return}if(e.ctrlKey||e.metaKey||e.altKey)return;if(e.key==='ArrowRight'){e.preventDefault();go(current+1)}if(e.key==='ArrowLeft'){e.preventDefault();go(current-1)}});
-document.querySelectorAll('.zoom').forEach(b=>b.onclick=()=>{modal.querySelector('img').src=b.dataset.src;modal.querySelector('img').alt=b.dataset.alt;modal.querySelector('p').textContent=b.dataset.alt;modal.showModal()});modal.querySelector('button').onclick=()=>modal.close();modal.onclick=e=>{if(e.target===modal)modal.close()};addEventListener('hashchange',()=>go(pageIndex(location.hash)));const initialPage=pageIndex(location.hash);requestAnimationFrame(()=>go(initialPage));
+const zoomImage=modal.querySelector(':scope > img');
+const zoomText=modal.querySelector(':scope > p');
+const detailPanel=modal.querySelector('[data-sunlit-panel]');
+const detailTabs=detailPanel.querySelector('nav');
+const detailContent=detailPanel.querySelector('[data-sunlit-content]');
+
+function showColourDetail(numbers) {
+ const templates=numbers.map(number=>document.getElementById('sunlit-detail-'+number));
+ const buttons=templates.map(template=>{
+  const button=document.createElement('button');
+  button.type='button';
+  button.textContent=template.dataset.label;
+  button.onclick=()=>select(template);
+  return button;
+ });
+ function select(template) {
+  detailContent.replaceChildren(template.content.cloneNode(true));
+  buttons.forEach((button,i)=>button.setAttribute('aria-pressed',String(templates[i]===template)));
+ }
+ detailTabs.hidden=templates.length===1;
+ detailTabs.replaceChildren(...buttons);
+ select(templates[0]);
+}
+
+document.querySelectorAll('.zoom').forEach(button=>button.onclick=()=>{
+ const colours=button.dataset.sunlit;
+ modal.classList.toggle('sunlit-detail-open',Boolean(colours));
+ modal.setAttribute('aria-label',colours?'和煦配色详情':'图片放大');
+ detailPanel.hidden=!colours;
+ zoomImage.hidden=zoomText.hidden=Boolean(colours);
+ if(colours) showColourDetail(colours.split(' '));
+ else {
+  zoomImage.src=button.dataset.src;
+  zoomImage.alt=button.dataset.alt;
+  zoomText.textContent=button.dataset.alt;
+ }
+ modal.showModal();
+});
+modal.querySelector(':scope > button').onclick=()=>modal.close();
+modal.onclick=e=>{if(e.target===modal)modal.close()};
+addEventListener('hashchange',()=>go(pageIndex(location.hash)));const initialPage=pageIndex(location.hash);requestAnimationFrame(()=>go(initialPage));

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1050 306" role="img" aria-labelledby="title desc">
+<title id="title">家具偏心锁 · 两步锁紧</title>
+<desc id="desc">拉杆沿板侧进入偏心件的径向开口，随后从板面旋转偏心件，带动拉杆把两块板收紧。</desc>
+<defs>
+  <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#edf0eb"/><stop offset=".55" stop-color="#bbc5c2"/><stop offset="1" stop-color="#84918c"/></linearGradient>
+  <marker id="travel" orient="auto" markerWidth="6" markerHeight="6" refX="5.1" refY="3" viewBox="0 0 6 6"><path d="M0 0L6 3 0 6Z" fill="#ae583c"/></marker>
+  <marker id="rotate" orient="auto" markerWidth="6" markerHeight="6" refX="5.1" refY="3" viewBox="0 0 6 6"><path d="M0 0L6 3 0 6Z" fill="#306b7e"/></marker>
+  <g id="base" stroke="#947b64" stroke-width="2.7" stroke-linejoin="round">
+    <path d="M51 174L109 129H300L245 174Z" fill="#eedcbf"/>
+    <path d="M51 174H124V239H245V265H51Z" fill="#dfc1a0"/>
+    <path d="M124 174L181 129H300V219L245 265V239H124Z" fill="#c7a787" opacity=".67"/>
+    <path d="M72 193h40m-39 16h23m-24 37h28" opacity=".42" fill="none"/>
+    <path d="M245 178L299 135V219L245 263" fill="none"/>
+  </g>
+  <g id="panel" stroke="#947b64" stroke-width="2.7" stroke-linejoin="round">
+    <path d="M0 92L53 50H134L81 92Z" fill="#f4e3c7"/>
+    <path d="M0 92H81V265H0Z" fill="#e1c6a5"/>
+    <path d="M81 92L134 50V223L81 265Z" fill="#c9a98a"/>
+    <path d="M58 107v44m0 76v19m-12-118v23" opacity=".43" fill="none"/>
+  </g>
+  <g id="cam" stroke="#4a5a55" stroke-width="3" stroke-linejoin="round">
+    <path d="M155 154Q199 132 231 155V176L211 184V207L232 214V227Q201 246 155 225Z" fill="url(#metal)"/>
+    <path d="M204 185L231 172V211L204 221Q193 203 204 185Z" fill="#4b5d58"/>
+    <ellipse cx="193" cy="151" rx="41" ry="17" fill="url(#metal)"/>
+    <path d="M177 150h32m-16-7v14" fill="none" stroke-linecap="round"/>
+    <path d="M220 149l8 2-8 3" fill="none" stroke-width="2"/>
+  </g>
+  <g id="pin" stroke-width="3" stroke="#4a5a55">
+    <path d="M-45 193H-4V206H-45Z" fill="url(#metal)"/>
+    <rect x="-55" y="187" width="12" height="25" rx="5" fill="url(#metal)"/>
+    <path d="M-39 193l6 13m5-13l6 13m5-13l6 13" fill="none" opacity=".65"/>
+  </g>
+</defs>
+<rect width="1050" height="306" fill="#faf6ee"/>
+<g fill="#fffaf0" stroke="#e0d4bf" stroke-width="2"><rect x="12" y="10" width="503" height="286" rx="15"/><rect x="535" y="10" width="503" height="286" rx="15"/></g>
+<g font-family="PingFang SC, sans-serif" font-size="32" font-weight="650" fill="#263d34"><text x="37" y="57">侧向插入</text><text x="560" y="57">旋转拉紧</text></g>
+<g transform="translate(6 5)">
+  <use href="#base"/>
+  <use href="#panel" x="353"/>
+  <path d="M231 199H350" stroke="#ae583c" stroke-width="2.2" stroke-dasharray="7 6"/>
+  <use href="#cam"/>
+  <use href="#pin" x="353"/>
+  <path d="M282 221h-42" stroke="#ae583c" stroke-width="4.5" fill="none" marker-end="url(#travel)"/>
+  <path d="M194 91v37" stroke="#306b7e" stroke-width="2.5" stroke-dasharray="5 6"/>
+</g>
+<g transform="translate(530 5)">
+  <use href="#base"/>
+  <use href="#panel" x="245"/>
+  <use href="#cam"/>
+  <use href="#pin" x="245"/>
+  <path d="M153 111q43-33 80 1" stroke="#306b7e" stroke-width="4.5" fill="none" marker-end="url(#rotate)"/>
+  <path d="M193 86v49" stroke="#306b7e" stroke-width="2.5" stroke-dasharray="6 5"/>
+  <path d="M236 234h-25" stroke="#ae583c" stroke-width="4" fill="none" marker-end="url(#travel)"/>
+  <path d="M245 174v91" stroke="#947b64" stroke-width="2.7"/>
+</g>
+</svg>
